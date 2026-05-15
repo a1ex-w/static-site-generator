@@ -1,7 +1,7 @@
 from textnode import TextNode, TextType
 
 def main():
-    t = TextNode('hello', TextType.PLAIN)
-    print(t)
+    node = TextNode('hello', TextType.PLAIN)
+    print(node)
 
 main()
